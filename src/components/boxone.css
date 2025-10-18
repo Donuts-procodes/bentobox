@@ -1,0 +1,42 @@
+.box-main {
+	/* margin: 2rem; */
+	width: 50%;
+	height: 100%;
+	display: grid;
+	margin: 0;
+}
+
+.upperbox {
+	display: flex;
+	flex-direction:column ;
+	height: 100%;
+	width: 100%;
+	margin: 0;
+	padding: 1rem;
+}
+.big{
+	width: 100%;;
+	/* border: 2px solid #fff; */
+	background-color: tomato;
+	margin: 0px;
+	height: 60%;
+	border-radius: 15px;
+	padding: 1rem;
+}
+.small{
+	width: 100%;;
+	margin: 0;
+	height: 40%;
+	display: flex;
+	flex-direction: row;
+	gap: 2rem;
+	padding-top: 1rem;
+	
+}
+.small>div{
+	padding: 1rem;
+	width: 50%;
+	/* border: 2px solid #fff; */
+	background-color: seagreen;
+	border-radius: 15px;
+}
